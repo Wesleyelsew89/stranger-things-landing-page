@@ -1,0 +1,524 @@
+* {
+  margin: 0px;
+  padding: 0;
+  box-sizing: border-box;
+  /* outline: 1px solid red;*/
+}
+
+@font-face {
+  font-family: "Benguiat";
+  src: url(fonts/BENGUIAT.TTF);
+}
+
+#preloader {
+  width: 100%;
+  height: 100vh;
+  background-color: #0c0102;
+  position: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  svg {
+    width: 35vw;
+    height: auto;
+
+    path {
+      fill: rgba(188, 11, 11, 0.354);
+      stroke: rgb(188, 11, 11);
+      stroke-dasharray: 1150;
+      stroke-dashoffset: 1150;
+    }
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+body {
+  background-color: #0c0102;
+  color: rgba(255, 255, 255, 0.9);
+  font-family: Poppins, sans-serif;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 4vw;
+  position: absolute;
+  z-index: 9;
+}
+
+section {
+  width: 100%;
+  display: flex;
+  padding: 7vw;
+}
+
+button {
+  font-family: Poppins, sans-serif;
+  font-size: 16px;
+  background-color: transparent;
+  color: rgba(255, 255, 255, 0.858);
+  display: flex;
+  align-items: center;
+  gap: 12x;
+  padding: 12px 0px 8px 0px;
+  border: none;
+  border-bottom: 1px solid white;
+  outline: none;
+  cursor: pointer;
+}
+
+h2 {
+  font-size: 32px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: 50% 0;
+  background-repeat: no-repeat;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7vw 7vw 7vw;
+  position: relative;
+
+  picture {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    z-index: 1;
+    left: 0;
+    top: 0;
+  }
+
+  .bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+  }
+
+  .esquerda,
+  .direita {
+    width: 30%;
+    z-index: 3;
+  }
+
+  h3 {
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 4px;
+  }
+
+  h1 {
+    color: white;
+    font-size: 3.7vw;
+    font-family: Benguiat;
+  }
+
+  .direita {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    p {
+      color: rgba(255, 255, 255, 0.917);
+      text-align: end;
+      font-size: 2vw;
+      margin-bottom: 10px;
+    }
+  }
+}
+
+.hero::before {
+  content: "";
+  background: linear-gradient(180deg, rgba(12, 1, 2, 0) 70%, #0c0102 100%);
+  position: absolute;
+  z-index: 2;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+}
+
+.bgMonstro {
+  background-image: url(imagens/wallpapersden_com_the_mind_flayer_coming_hd_stranger_things_1920x1080_2_1x.webp);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  z-index: 2;
+  background-color: #0c0102;
+}
+
+.secaoCidade {
+  flex-direction: column;
+  position: relative;
+
+  .titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .cards {
+    margin-top: 52px;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+  }
+
+  .card {
+    background-image: url(imagens/group_3.webp);
+    width: 32.2%;
+    aspect-ratio: 16/9;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+  }
+
+  .card:nth-child(2) {
+    background-image: url(imagens/group_4.webp);
+  }
+
+  .card:nth-child(3) {
+    background-image: url(imagens/group_5.webp);
+  }
+
+  h3 {
+    font-size: 16px;
+    margin: 0px 0px 4px 10px;
+  }
+
+  h2 {
+    font-weight: 500;
+  }
+
+  p {
+    font-size: 12px;
+    margin: 0px 10px 4px 0px;
+  }
+}
+
+.secaoDepoimentos {
+  flex-direction: column;
+
+  .logotipos {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+  }
+
+  .depoimentos {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 62px;
+
+    .depoimento {
+      width: 31%;
+    }
+
+    img {
+      margin-bottom: 2px;
+    }
+  }
+}
+
+.secaoObrigado {
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  position: relative;
+
+  h2 {
+    font-weight: 500;
+  }
+
+  ul {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+}
+
+footer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-image: url(imagens/f5d0c5a2605209be7f977299e926f63e_1_1.webp);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  .conteudoFooter {
+    display: flex;
+    width: 100%;
+    padding: 7vw;
+
+    .logoFooter {
+      width: 30%;
+    }
+
+    .logoFooter h3 {
+      font-size: 24px;
+      font-weight: 500;
+      letter-spacing: 4px;
+    }
+
+    #tituloFooter {
+      color: white;
+      font-size: 3.7vw;
+      font-family: Benguiat;
+    }
+  }
+
+  .secaoFooter {
+    display: flex;
+    flex: 1;
+    justify-content: end;
+    gap: 6%;
+    align-items: end;
+
+    h3 {
+      font-size: 18px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .social {
+      ul {
+        display: flex;
+        gap: 12px;
+      }
+    }
+  }
+
+  .logotiposFooter {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4vw;
+  }
+
+  .textoInfinito {
+    display: flex;
+    width: max-content;
+
+    h3 {
+      color: rgb(200, 200, 200);
+      font-size: 14vw;
+      font-family: Benguiat sans-serif;
+      mix-blend-mode: color-dodge;
+      animation: textoInfinito 32s infinite linear;
+      padding-left: 6vw;
+    }
+  }
+}
+
+@keyframes textoInfinito {
+  0% {
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@media (max-width: 600px) {
+  #preloader svg {
+    width: 70vw;
+    height: auto;
+  }
+
+  header {
+    padding: 6vw;
+  }
+
+  section {
+    padding: 0 4vw 0 4vw;
+  }
+
+  .hero {
+    padding: 26% 4vw 0;
+  }
+
+  h2 {
+    font-size: 5vw;
+  }
+
+  .hero {
+    flex-direction: column;
+
+    .esquerda,
+    .direita {
+      width: 100%;
+    }
+
+    .esquerda h3,
+    h1 {
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 16vw;
+    }
+
+    h3 {
+      letter-spacing: 10px;
+    }
+
+    .direita {
+      align-items: start;
+
+      p {
+        font-size: 5.5vw;
+        text-align: start;
+        margin-bottom: 16px;
+      }
+    }
+  }
+
+  .secaoCidade {
+    margin-top: 60px;
+    button {
+      display: none;
+    }
+
+    .cards {
+      margin-top: 20px;
+      flex-direction: column;
+    }
+
+    .card {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+  }
+
+  .secaoDepoimentos {
+    margin-top: 30px;
+    .logotipos {
+      img:nth-child(1),
+      img:nth-child(3) {
+        width: 20%;
+      }
+      img:nth-child(2) {
+        width: 40%;
+      }
+    }
+    .depoimentos {
+      flex-direction: column;
+      gap: 32px;
+
+      .depoimento {
+        width: 100%;
+        margin-bottom: 20px;
+        text-align: justify;
+      }
+    }
+  }
+
+  .secaoObrigado {
+    margin: 36px 0;
+    h2 {
+      font-size: 6.2vw;
+      text-align: center;
+    }
+
+    ul {
+      display: flex;
+      width: max-content;
+      gap: 16px;
+      animation: textoInfinitodepoimentos 20s infinite linear;
+      padding-left: 6vw;
+    }
+  }
+
+  @keyframes textoInfinitodepoimentos {
+    0% {
+    }
+
+    100% {
+      transform: translateX(-41%);
+    }
+  }
+
+  footer {
+    margin-top: 18px;
+    padding-top: 20px;
+
+    .conteudoFooter {
+      padding: 4vw;
+      flex-direction: column;
+
+      .logoFooter {
+        width: 100%;
+
+        h2,
+        h3 {
+          text-align: center;
+        }
+
+        h2 {
+          font-size: 16.5vw !important;
+        }
+
+        h3 {
+          letter-spacing: 11px;
+          font-weight: 400;
+        }
+      }
+    }
+
+    .secaoFooter {
+      color: rgba(255, 255, 255, 0.881);
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: start;
+
+      .social {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        margin: 32px 0 32px;
+      }
+      .institucional {
+        width: 40%;
+      }
+
+      .parceiro {
+        width: 50%;
+      }
+
+      .parceiro img {
+        width: 100%;
+      }
+    }
+
+    .logotiposFooter {
+      margin-top: 150px;
+    }
+
+    .logotiposFooter img {
+      width: 16%;
+    }
+
+    .textoInfinito h3 {
+      font-size: 62px;
+    }
+  }
+}
